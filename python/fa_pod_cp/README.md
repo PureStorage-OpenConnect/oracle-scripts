@@ -36,7 +36,8 @@ If the JSON file does not specify target authentication credentials, the code wi
 
 # Changing Rules and Policies.
 
-The script allows for the cloned file systems to be exported using the suffix (-a) specified on the command line.\
+The script allows for the cloned file systems to be exported with revised policy and export rules.\
+The revised settings can be specified in the JSON file provided.\
 An example is shown below:
 
 ```
@@ -92,10 +93,17 @@ cloning pod gct-oradb-swingdb-pod to gct-pod-tmp
 cloning policies for gct-pod-tmp
 cloning policy gct-oradb-swingdb-pod::gct-oradb-nfs-pol as gct-pod-tmp::gct-oradb-nfs-pol
 ============
+deleting rule r_43763
+deleting rule r_43764
+deleting rule r_43765
+deleting rule r_43766
+replaced client rules on gct-pod-tmp::gct-oradb-nfs-pol
+============
 getting directory exports for gct-oradb-swingdb-pod
 clone of gct-nfs-ora-swingdb-fra exported as gct-nfs-ora-swingdb-fra-clone
 clone of gct-nfs-ora-swingdb-data exported as gct-nfs-ora-swingdb-data-clone
 ============
 pod cloning complete
+
 
 ```
