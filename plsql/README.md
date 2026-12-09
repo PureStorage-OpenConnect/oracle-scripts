@@ -11,3 +11,8 @@ Most of these scripts will probably also work on Oracle 23, Oracle 18 and Oracle
 - Purity 6.x or later
 - Database files on Everpure Flash Storage
 
+# Files
+
+- everpure_fa_pg_snap.sql - PL/SQL code block to call a snapshot using the Purity REST API
+- everpure_fa_mk_user.sql - script to create the puresnap user (example is 26ai).
+- everpure_fa_mk_table.sql - script to create the everpure_snapshot_control table - needed by everpure_fa_pg_snap.sql
