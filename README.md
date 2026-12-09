@@ -29,5 +29,6 @@ This repository contains several sub-directories:
 
 * [bash](./bash/) - simple Linux bash scripts to clone an Oracle database on Pure Flash Array.
 * [python](./python/) - Python scripts to automate snapshot and cloning of Oracle databases on Pure Flash Array.
+* [PL/SQL](./plsql/) - PL/SQL script and code to automate snapshot and cloning of Flash Array protection groups from inside of an Oracle database.
 * [ORCA](../../../ORCA) - Oracle Rapid Clone Automation with Ansible- for cloning Oracle databases using Ansible.
 
