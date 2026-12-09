@@ -3,7 +3,7 @@
 
 # Technical Requirements
 All scripts in this repository are designed for Oracle 26ai and Oracle 19c.\
-Most of these scripts will probably also work on Oracle 23, Oracle 18 and Oracle 12.\
+Most of these scripts will probably also work on Oracle 23, Oracle 18 and Oracle 12.
 
 # Requirements
 
