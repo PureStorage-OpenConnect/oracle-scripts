@@ -20,4 +20,5 @@ This repository contains several sub-directories:
 * [fa_pg_ora_snap](./fa_pg_ora_snap) - Python script to snapshot and optionally clone an Oracle database using Pure Flash Array protection groups (requires fa_pg_snap).
 * [fa_pg_ora_snap_rac](./fa_pg_ora_snap_rac) - Python script to snapshot and clone an Oracle database to/from remote servers including RAC clustered databases (requires fa_pg_snap and fa_pg_ora_snap).
 * [fa_pod_cp](./fa_pod_cp/) - Python script to clone an NFS exported file system from an Everpure Flash Array (Not database aware).
+* [fa_query_vol](./fa_query_vol/) - Python script to use Purity Fleet extensions to determine location of volumes (Not database aware).
 * [clonedb2hosts](./clonedb2hosts/) - Older Python script to clone an Oracle database.  Many parameters are hard coded in the script.
